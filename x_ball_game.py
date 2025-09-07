@@ -100,7 +100,7 @@ class Brick:
         pygame.draw.rect(screen, BLACK, self.rect, 2)
 
 #game_functions
-def create_level(level_num):
+def create_level(level_number):
     """Creates a brick layout based on the level number."""
     bricks = []
     rows = 6
@@ -109,11 +109,11 @@ def create_level(level_num):
     
     for row in range(rows):
         for col in range(cols):
-            if level_num == 1 and (col % 2 == 0):
+            if level_number == 1 and (col % 2 == 0):
                 continue
-            if level_num == 2 and (row + col) % 2 == 0:
+            if level_number == 2 and (row + col) % 2 == 0:
                 continue
-            if level_num == 3 and (2 < col < 7 and 1 < row < 4):
+            if level_number == 3 and (2 < col < 7 and 1 < row < 4):
                  continue
 
             brick_x = col * (75 + 5) + 35
